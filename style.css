@@ -1,0 +1,140 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#fdfaf6;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#2c1b18;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{color:#fff;font-weight:700;}
+
+nav ul{display:flex;gap:25px;list-style:none;}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ffb347;
+}
+
+.menu-toggle{
+display:none;
+color:white;
+font-size:24px;
+cursor:pointer;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{font-size:50px;}
+
+.btn{
+background:#ffb347;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+text-decoration:none;
+color:black;
+font-weight:600;
+transition:0.3s;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#ffa500;
+transform:scale(1.05);
+}
+
+.menu{padding:60px;text-align:center;}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.menu-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.menu-card:hover{
+transform:translateY(-10px);
+}
+
+.menu-card button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#2c1b18;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.menu-card button:hover{
+background:#ffb347;
+color:black;
+}
+
+.cart-section{
+padding:60px;
+text-align:center;
+}
+
+footer{
+background:#2c1b18;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+.fade-in{
+animation:fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+nav ul{
+display:none;
+flex-direction:column;
+background:#2c1b18;
+position:absolute;
+right:0;
+top:70px;
+padding:20px;
+}
+.menu-toggle{display:block;}
+}

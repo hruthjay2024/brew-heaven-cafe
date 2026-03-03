@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Brew Haven</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<h2 class="logo">Brew Haven</h2>
+<ul id="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+</ul>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+</header>
+
+<section class="menu fade-in">
+<h1>Our Special Menu</h1>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<h3>Espresso</h3>
+<p>Strong & bold shot of energy.</p>
+<span>₹120</span><br>
+<button onclick="addToCart('Espresso',120)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<h3>Cappuccino</h3>
+<p>Perfect blend of coffee & milk.</p>
+<span>₹180</span><br>
+<button onclick="addToCart('Cappuccino',180)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<h3>Latte</h3>
+<p>Smooth creamy delight.</p>
+<span>₹200</span><br>
+<button onclick="addToCart('Latte',200)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<h3>Brownie</h3>
+<p>Rich chocolate goodness.</p>
+<span>₹150</span><br>
+<button onclick="addToCart('Brownie',150)">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Brew Haven Café</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
